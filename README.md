@@ -6,7 +6,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card/phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/card/phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card/desktop-dark.svg">
-  <img src="assets/card/desktop-light.svg" width="100%" alt="Hi! I'm Arjun. I'm a passionate developer with a keen interest in open-source projects and community building. Using Swift to develop Resolve. Taking courses in software engineering, algorithms, testing, and user interfaces. Looking to collaborate on open-source projects in software development and AI. Fun fact: I love photography! Now: exchange semester at the Technical University of Munich; Software Engineer at Ivo AI in San Francisco. Tools: Swift, SwiftUI, TypeScript, React, Next.js, Node.js, Tailwind CSS, Python, Supabase, Firebase, PostgreSQL, Docker, Git, Figma, JavaScript, Java, C++, GitHub.">
+  <img src="assets/card/desktop-light.svg" width="100%" alt="Hi! I'm Arjun. I'm a passionate developer with a keen interest in open-source projects and community building. Using Swift to develop Resolve. Taking courses in software engineering, algorithms, testing, and user interfaces. Looking to collaborate on open-source projects in software development and AI. Fun fact: I love photography! Now: exchange semester at the Technical University of Munich; Software Engineer at Ivo AI in San Francisco; Incoming Software Engineer at Google in Mountain View (Summer '27). Tools: Swift, SwiftUI, TypeScript, React, Next.js, Node.js, Tailwind CSS, Python, Supabase, Firebase, PostgreSQL, Docker, Git, Figma, JavaScript, Java, C++, GitHub.">
 </picture>
 
 <a href="https://vsco.co/arjun-sehgal/gallery">

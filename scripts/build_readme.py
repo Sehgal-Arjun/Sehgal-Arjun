@@ -33,6 +33,7 @@ CONTENT = {
     "now": [
         [("Exchange semester at the ", ""), ("Technical University of Munich", "b")],
         [("Software Engineer at ", ""), ("Ivo AI", "b"), (" in San Francisco", "")],
+        [("Incoming Software Engineer at ", ""), ("Google", "b"), (" in Mountain View (Summer '27)", "")],
     ],
     "tools": ["Swift", "SwiftUI", "TypeScript", "React", "Next.js", "Node.js", "Tailwind CSS",
               "Python", "Supabase", "Firebase", "PostgreSQL", "Docker", "Git", "Figma",
