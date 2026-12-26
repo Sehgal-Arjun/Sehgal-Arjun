@@ -28,7 +28,7 @@ CONTENT = {
         [("Using Swift to develop ", ""), ("Resolve", "b")],
         [("Taking courses in software engineering, algorithms, testing, and user interfaces", "")],
         [("Looking to collaborate on open-source projects in software development and AI", "")],
-        [("Fun fact: I love photography! Take a look at some of ", ""), ("my photos", "link"), (" ;)", "")],
+        [("Fun fact: I love photography! See my photos below :)", "")],
     ],
     "now": [
         [("Exchange semester at the ", ""), ("Technical University of Munich", "b")],
